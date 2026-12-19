@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ed">
+    <meta name="description" content="填寫健身教練學員資料，讓教練為你規劃合適、安全的訓練。">
+    <title>學員訓練評估｜FORM & FLOW</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="FORM & FLOW 首頁">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>FORM <span class="brand-amp">&</span> FLOW</span>
+      </a>
+      <span class="topbar-note">PERSONAL TRAINING · TAIPEI</span>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR TRAINING STARTS HERE</p>
+        <h1>先認識你，<br><span>再一起變強。</span></h1>
+        <p class="intro-copy">告訴我你的目標、習慣與身體狀況，<br class="desktop-break">我們會一起找到適合你的訓練方式。</p>
+        <div class="intro-meta">
+          <span><span class="meta-dot"></span> 約需 3–5 分鐘</span>
+          <span>學員初次評估表</span>
+        </div>
+      </section>
+
+      <div class="form-layout">
+        <aside class="side-note">
+          <span class="side-note-number">01 — 04</span>
+          <p>你的每一個答案，<br>都是更好計畫的開始。</p>
+          <span class="side-note-caption">TAKE YOUR TIME. THERE'S NO WRONG ANSWER.</span>
+        </aside>
+
+        <form id="intake-form">
+          <section class="form-section" aria-labelledby="basics-title">
+            <div class="section-heading">
+              <span class="section-number">01</span>
+              <div>
+                <h2 id="basics-title">關於你</h2>
+                <p>讓我知道怎麼稱呼你，以及如何聯絡你。</p>
+              </div>
+            </div>
+            <div class="field-grid">
+              <label class="field">
+                <span>姓名 <span class="required">*</span></span>
+                <input name="name" autocomplete="name" placeholder="你的姓名" required>
+              </label>
+              <label class="field">
+                <span>稱謂</span>
+                <select name="gender">
+                  <option value="">請選擇（選填）</option>
+                  <option>女性</option>
+                  <option>男性</option>
+                  <option>非二元／其他</option>
+                  <option>不方便透露</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>年齡 <span class="required">*</span></span>
+                <div class="input-suffix">
+                  <input name="age" type="number" min="14" max="100" inputmode="numeric" placeholder="例如 28" required>
+                  <span>歲</span>
+                </div>
+              </label>
+              <label class="field">
+                <span>手機號碼 <span class="required">*</span></span>
+                <input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="09xx-xxx-xxx" required>
+              </label>
+              <label class="field">
+                <span>Email <span class="required">*</span></span>
+                <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </label>
+              <label class="field">
+                <span>LINE ID</span>
+                <input name="line" placeholder="方便聯絡的 LINE ID（選填）">
+              </label>
+            </div>
+          </section>
+
+          <section class="form-section" aria-labelledby="goals-title">
+            <div class="section-heading">
+              <span class="section-number">02</span>
+              <div>
+                <h2 id="goals-title">你的訓練方向</h2>
+                <p>不需要想得很完整，從現在最在意的事開始。</p>
+              </div>
+            </div>
+            <fieldset class="choice-fieldset">
+              <legend>目前最想達成的目標 <span class="required">*</span><span class="legend-hint">可複選</span></legend>
+              <div class="choice-grid">
+                <label class="choice"><input type="checkbox" name="goals" value="增肌"><span class="choice-box"></span>增肌</label>
+                <label class="choice"><input type="checkbox" name="goals" value="減脂"><span class="choice-box"></span>減脂</label>
+                <label class="choice"><input type="checkbox" name="goals" value="改善體態"><span class="choice-box"></span>改善體態</label>
+                <label class="choice"><input type="checkbox" name="goals" value="增加肌力"><span class="choice-box"></span>增加肌力</label>
+                <label class="choice"><input type="checkbox" name="goals" value="提升運動表現"><span class="choice-box"></span>提升運動表現</label>
+                <label class="choice"><input type="checkbox" name="goals" value="改善肩頸腰背不適"><span class="choice-box"></span>改善肩頸腰背不適</label>
+                <label class="choice"><input type="checkbox" name="goals" value="建立運動習慣"><span class="choice-box"></span>建立運動習慣</label>
+                <label class="choice"><input type="checkbox" name="goals" value="其他"><span class="choice-box"></span>其他</label>
+              </div>
+              <p class="field-error" id="goals-error" aria-live="polite"></p>
+            </fieldset>
+            <div class="field-grid field-grid-three">
+              <label class="field">
+                <span>目前運動頻率</span>
+                <select name="exercise_frequency">
+                  <option value="">請選擇</option>
+                  <option>目前沒有固定運動</option>
+                  <option>每週 1–2 次</option>
+                  <option>每週 3–4 次</option>
+                  <option>每週 5 次以上</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>希望每週訓練</span>
+                <select name="sessions_per_week">
+                  <option value="">請選擇</option>
+                  <option>1 次</option>
+                  <option>2 次</option>
+                  <option>3 次</option>
+                  <option>彈性安排</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>偏好的訓練地點</span>
+                <select name="location">
+                  <option value="">請選擇</option>
+                  <option>健身房</option>
+                  <option>住家／社區</option>
+                  <option>戶外</option>
+                  <option>都可以討論</option>
+                </select>
+              </label>
+            </div>
+            <label class="field field-spaced">
+              <span>你希望透過訓練，為生活帶來什麼改變？</span>
+              <textarea name="motivation" rows="3" placeholder="任何想法都可以分享，選填"></textarea>
+            </label>
+          </section>
+
+          <section class="form-section" aria-labelledby="health-title">
+            <div class="section-heading">
+              <span class="section-number">03</span>
+              <div>
+                <h2 id="health-title">身體狀況與安全</h2>
+                <p>這些資訊能幫助教練更安全地安排訓練。</p>
+              </div>
+            </div>
+            <fieldset class="choice-fieldset">
+              <legend>目前是否有受傷、疼痛或需要留意的健康狀況？ <span class="required">*</span></legend>
+              <div class="radio-row">
+                <label class="choice"><input type="radio" name="has_conditions" value="沒有" required><span class="radio-box"></span>沒有</label>
+                <label class="choice"><input type="radio" name="has_conditions" value="有" required><span class="radio-box"></span>有，請在下方說明</label>
+              </div>
+            </fieldset>
+            <label class="field field-spaced">
+              <span>受傷部位、病史或其他注意事項</span>
+              <textarea name="health_notes" rows="4" placeholder="例如：曾有膝蓋不適、手術恢復中、醫師建議避免的動作等。選填"></textarea>
+              <span class="field-hint">請只分享訓練安全所需的資訊；若有疑慮，請先諮詢醫療專業人員。</span>
+            </label>
+          </section>
+
+          <section class="form-section" aria-labelledby="schedule-title">
+            <div class="section-heading">
+              <span class="section-number">04</span>
+              <div>
+                <h2 id="schedule-title">時間與聯絡</h2>
+                <p>留下方便的時段，我會再和你確認。</p>
+              </div>
+            </div>
+            <fieldset class="choice-fieldset">
+              <legend>你通常方便訓練的時段 <span class="legend-hint">可複選</span></legend>
+              <div class="choice-grid">
+                <label class="choice"><input type="checkbox" name="available_times" value="平日早上"><span class="choice-box"></span>平日早上</label>
+                <label class="choice"><input type="checkbox" name="available_times" value="平日下午"><span class="choice-box"></span>平日下午</label>
+                <label class="choice"><input type="checkbox" name="available_times" value="平日晚上"><span class="choice-box"></span>平日晚上</label>
+                <label class="choice"><input type="checkbox" name="available_times" value="週末"><span class="choice-box"></span>週末</label>
+                <label class="choice"><input type="checkbox" name="available_times" value="時間彈性"><span class="choice-box"></span>時間彈性</label>
+              </div>
+            </fieldset>
+            <label class="field field-spaced">
+              <span>還有什麼想先告訴教練的嗎？</span>
+              <textarea name="other_notes" rows="3" placeholder="例如：過去的訓練經驗、特別期待或其他問題，選填"></textarea>
+            </label>
+          </section>
+
+          <section class="submit-section">
+            <label class="consent">
+              <input type="checkbox" name="consent" required>
+              <span class="consent-check" aria-hidden="true"></span>
+              <span>我同意教練使用以上資料聯絡我並評估訓練安排。我了解此表單僅供初步溝通，不能取代醫療診斷。<span class="required">*</span></span>
+            </label>
+            <p class="privacy-note"><span aria-hidden="true">◎</span> 你的資料不會經由此頁面上傳或傳送給任何人；按下送出後，表單會在你的裝置下載一份 JSON 資料檔，請自行交給教練。</p>
+            <button class="submit-button" type="submit">
+              <span>完成填寫並下載資料</span>
+              <span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+            <p class="submit-status" id="submit-status" role="status" aria-live="polite"></p>
+          </section>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <a class="brand footer-brand" href="#" aria-label="FORM & FLOW 回到頁首">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>FORM <span class="brand-amp">&</span> FLOW</span>
+      </a>
+      <span>MOVE WELL. FEEL STRONG.</span>
+    </footer>
+  </body>
+</html>
